@@ -2,7 +2,7 @@ export const cvFiles = [
   {
     label: "Full Stack Software Engineer",
     description: "Engineering roles — frontend, backend, full-stack",
-    filename: "Oladiti Adewale John CV Full Stack Software Engineer 2026.docx",
+    filename: "Oladiti Adewale John CV Full Stack Software Engineer 2026v2.pdf",
     category: "engineering",
   },
   {
