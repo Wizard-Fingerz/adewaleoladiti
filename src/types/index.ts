@@ -19,6 +19,23 @@ export interface Project {
   projectType: 'featured' | 'venture' | 'other';
 }
 
+export interface ExperienceHighlightGroup {
+  title: string;
+  items: string[];
+}
+
+export interface ExperienceKeyProject {
+  name: string;
+  description: string;
+}
+
+export interface ExperienceClientRole {
+  organization: string;
+  role: string;
+  period: string;
+  summary: string;
+}
+
 export interface Experience {
   organization: string;
   role: string;
@@ -27,6 +44,10 @@ export interface Experience {
   location?: string;
   description: string;
   responsibilities: string[];
+  responsibilityGroups?: ExperienceHighlightGroup[];
+  keyProjects?: ExperienceKeyProject[];
+  clients?: ExperienceClientRole[];
+  competencies?: string[];
   technologies: string[];
   category: string;
 }

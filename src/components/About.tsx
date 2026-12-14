@@ -25,7 +25,7 @@ export default function About() {
           <div className="grid md:grid-cols-5 gap-16 mb-20">
             <div className="md:col-span-3 space-y-6">
               <p className="text-lg text-[#0B0B0B]/65 leading-relaxed">
-                I started from software engineering and have worked across real production systems in healthcare, education, travel and fintech. My engineering experience includes backend architecture, frontend development, API design, database design, authentication, payments, deployment and cloud infrastructure.
+                I started from software engineering and have worked across enterprise software, healthcare, education, travel and fintech systems. My engineering experience includes backend architecture, frontend development, API design, database design, authentication, payments, requirements engineering, deployment and cloud infrastructure.
               </p>
               <p className="text-lg text-[#0B0B0B]/65 leading-relaxed">
                 But my interests have expanded beyond writing code. I am pursuing an MBA and increasingly work at the intersection of technology, operations, product thinking and business strategy.

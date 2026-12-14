@@ -6,7 +6,7 @@ export const capabilities: Capability[] = [
     category: "Engineering",
     capability: "Full-Stack Development",
     description: "Building complete web applications from backend to frontend with modern technologies.",
-    evidence: "Production EHR platform, LMS, Travel platform"
+    evidence: "Enterprise ERP/EIS platforms, Production EHR, LMS, Travel platform"
   },
   {
     category: "Engineering",
@@ -36,7 +36,7 @@ export const capabilities: Capability[] = [
     category: "Engineering",
     capability: "System Architecture",
     description: "Designing scalable and maintainable system architectures.",
-    evidence: "Full system ownership on multiple projects"
+    evidence: "Enterprise ERP/EIS, FraudTX, EHR, and LMS system architectures"
   },
   {
     category: "Engineering",
@@ -54,7 +54,7 @@ export const capabilities: Capability[] = [
     category: "Engineering",
     capability: "Cloud Deployment",
     description: "Deploying and managing applications on cloud platforms.",
-    evidence: "AWS, Render, Vercel deployments"
+    evidence: "AWS, Huawei Cloud deployment planning, Render, Vercel deployments"
   },
   {
     category: "Engineering",
@@ -91,7 +91,7 @@ export const capabilities: Capability[] = [
     category: "Product & Systems",
     capability: "Requirements Analysis",
     description: "Gathering and analyzing requirements to define product scope.",
-    evidence: "Client requirements gathering for travel platform"
+    evidence: "SRS documents, functional specs, and client requirements gathering"
   },
   {
     category: "Product & Systems",

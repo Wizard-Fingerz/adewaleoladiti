@@ -2,6 +2,60 @@ import { Project } from '@/types';
 
 export const projects: Project[] = [
   {
+    title: "Boch Enterprise Operating System (BOCH EOS)",
+    slug: "boch-eos",
+    category: "Enterprise Systems",
+    description: "An integrated Enterprise Resource Planning (ERP) and Enterprise Information System (EIS) unifying departmental operations, role-based dashboards, and AI-enabled business workflows.",
+    problem: "Organizations often struggle with fragmented departmental tools and manual processes across HR, finance, procurement, inventory, projects, and internal communication instead of one centralized operating system.",
+    role: "Software Engineer | Enterprise Solutions & Systems Development",
+    responsibilities: [
+      "Research, requirements gathering, system analysis, and architecture design",
+      "Translating business workflows into SRS documents, functional specifications, and phased implementation plans",
+      "Contributing to enterprise modules covering HR, performance, tasks, projects, finance, procurement, inventory, administration, and internal communication",
+      "Designing role-based dashboards with Python/Django backend and React.js frontend connected via RESTful APIs",
+      "Researching self-hosted AI capabilities for document generation, internal knowledge retrieval, workflow automation, and decision support"
+    ],
+    technologies: ["Python", "Django", "React.js", "RESTful APIs", "RBAC", "Docker", "Self-Hosted AI"],
+    features: [
+      "Integrated ERP & EIS modules across HR, finance, procurement, inventory, projects, and tasks",
+      "Role-based operational and management dashboards",
+      "Workflow automation and centralized organizational insights",
+      "AI-powered document generation, internal knowledge management, and decision support",
+      "Containerized deployment across public cloud, private cloud, and on-premises environments"
+    ],
+    architecture: "Modular Python/Django backend exposing RESTful APIs with authentication and role-based access control (RBAC), paired with a responsive React.js frontend and Docker containerization for cloud or on-premises deployment.",
+    outcome: "Active research, requirements engineering, architectural planning, and ongoing platform development at Boch Systems Company Limited.",
+    projectType: "featured",
+    status: "In Development"
+  },
+  {
+    title: "FraudTX",
+    slug: "fraudtx",
+    category: "FinTech / Fraud Detection",
+    description: "An intelligent financial fraud detection and transaction monitoring solution built for secure core banking integration, behavioural anomaly detection, and institution-controlled deployment.",
+    problem: "Financial institutions require real-time transaction visibility, automated fraud detection workflows, and investigation tools without exposing sensitive banking or customer data to external infrastructure.",
+    role: "Software Engineer | Enterprise Solutions & Systems Development",
+    responsibilities: [
+      "Participating in technical research, solution architecture, and functional specification planning",
+      "Exploring secure RESTful API integration and real-time data exchange with core banking applications",
+      "Researching transaction monitoring architectures, behavioural analysis, anomaly detection, and predictive analytics",
+      "Contributing to centralized monitoring dashboards for fraud alerts, risk assessment, and investigation management",
+      "Researching Docker-based containerization and dedicated cloud (including Huawei Cloud) or on-premises deployment strategies"
+    ],
+    technologies: ["Python", "Django", "React.js", "RESTful APIs", "Docker", "Huawei Cloud", "Anomaly Detection"],
+    features: [
+      "Real-time transaction monitoring and core banking API integration",
+      "Behavioural analysis, anomaly detection, and risk assessment workflows",
+      "Centralized dashboards for fraud alerts and investigation management",
+      "Customer-controlled deployment across public cloud, private cloud, and on-premises environments",
+      "Data privacy preservation through dedicated containerized deployment"
+    ],
+    architecture: "Python/Django backend services and React.js monitoring dashboards connected via secure RESTful APIs with RBAC, designed for Docker-containerized deployment within financial institutions' own infrastructure.",
+    outcome: "Active technical research, system architecture, API integration planning, and secure deployment design at Boch Systems Company Limited.",
+    projectType: "featured",
+    status: "In Development"
+  },
+  {
     title: "Electronic Health Record Platform",
     slug: "electronic-health-record-platform",
     category: "Healthcare Technology",

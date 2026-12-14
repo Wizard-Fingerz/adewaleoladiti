@@ -7,6 +7,11 @@ import ScrollReveal from './ScrollReveal';
 const featuredProjects = projects.filter(p => p.projectType === 'featured');
 
 const categoryColors: Record<string, string> = {
+  'Enterprise Systems': 'bg-slate-100 text-slate-800 border-slate-200',
+  'FinTech / Fraud Detection': 'bg-amber-50 text-amber-700 border-amber-100',
+  'Healthcare Technology': 'bg-emerald-50 text-emerald-700 border-emerald-100',
+  'Education Technology': 'bg-blue-50 text-blue-700 border-blue-100',
+  'Travel / FinTech': 'bg-purple-50 text-purple-700 border-purple-100',
   'Healthcare': 'bg-emerald-50 text-emerald-700 border-emerald-100',
   'Education': 'bg-blue-50 text-blue-700 border-blue-100',
   'Travel': 'bg-purple-50 text-purple-700 border-purple-100',
@@ -40,7 +45,7 @@ export default function FeaturedProjects() {
               Featured Projects
             </h2>
             <p className="text-[#8A8A8A] text-lg max-w-2xl">
-              Production systems built across healthcare, education, travel, and fintech.
+              Systems built and under active development across enterprise ERP, fintech, healthcare, education, and travel.
             </p>
           </div>
         </ScrollReveal>
